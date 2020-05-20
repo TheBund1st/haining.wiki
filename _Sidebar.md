@@ -13,6 +13,7 @@
     * Bind & Unbind Social Media Account
 * Domain Models
   * Transactions
+    * Customer Access Token
   * Entity Refs
     * Customer
     * Mobile Phone Number
